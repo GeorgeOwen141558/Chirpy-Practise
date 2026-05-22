@@ -1,0 +1,199 @@
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf9f6;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+/* ── Nav ── */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nav .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #2c3e50;
+}
+
+/* ── Hero ── */
+.hero {
+  max-width: 700px;
+  margin: 5rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.highlight {
+  color: #e74c3c;
+  font-style: italic;
+}
+
+.cta-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* TASK 2: fix the typo in background-color below */
+.btn-primary {
+  background-color: grren;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #2c3e50;
+  border: 2px solid #2c3e50;
+  padding: 0.8rem 1.8rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.trust-signals {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+/* ── Features ── */
+.features {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.feature-card {
+  border: 2px solid #2c3e50;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: left;
+}
+
+.highlight-card {
+  background-color: #f5c518;
+}
+
+.feature-card h3 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.8rem;
+  color: #888;
+}
+
+.feature-card p {
+  font-size: 1rem;
+}
+
+/* ── Pricing ── */
+.pricing {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.pricing-card {
+  border: 2px solid #2c3e50;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: left;
+}
+
+.pricing-card.popular {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.pricing-card h3 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-card .price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-card ul {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.pricing-card ul li::before {
+  content: "✓ ";
+}
+
+.pricing-card button {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 2rem;
+  border: 2px solid currentColor;
+  background: transparent;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
